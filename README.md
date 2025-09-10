@@ -1,0 +1,3 @@
+# Dense-mapping-from-sparse-visual-odometry
+This is official implementation of our work titled "Dense mapping from sparse visual odometry: a lightweight uncertainty-guaranteed depth completion method".
+The code is coming soon...
